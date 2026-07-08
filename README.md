@@ -15,7 +15,7 @@ I enjoy build pratical cybersecuritry projects that demonstarte real-world skill
 ## Projects
 | Project | Discription | Repository |
 |---------|-------------|------------|
-| OSINT Investigation | Conducted an OSINT Investigation on a target organization | Coming soon |
+| OSINT Investigation | Conducted an OSINT Investigation on a target organization | https://github.com/MorganIsaac999/osint-project |
 | Log Analysis | Analyzed IIS and Windows Event Logs to identify attacks | Coming soon |
 
 ## Skills
