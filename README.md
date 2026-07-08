@@ -17,6 +17,7 @@ I enjoy build pratical cybersecuritry projects that demonstarte real-world skill
 |---------|-------------|------------|
 | OSINT Investigation | Conducted an OSINT Investigation on a target organization | https://github.com/MorganIsaac999/osint-project |
 | Log Analysis | Analyzed IIS and Windows Event Logs to identify attacks | Coming soon |
+| Malware Analysis | Analyzing and report of malicious files and software | https://github.com/MorganIsaac999/malware-analysis |
 
 ## Skills
 ### Operating Systems
