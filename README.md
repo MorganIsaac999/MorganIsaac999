@@ -1,16 +1,54 @@
-## Hi there 👋
+# Hi, I'm Morgan Tariladei Isaac
 
-<!--
-**MorganIsaac999/MorganIsaac999** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## About Me
+I'm a Cybersecuirty student at NIIT Port Harcourt Passionate about offensive and defensive cybersecurity.
+I enjoy build pratical cybersecuritry projects that demonstarte real-world skills in:
+- Penetration Testing
+- Log Analysis
+- Malware Analysis
+- Digital Forenics
+- OSINT
+- Treat Hunting
+- Social Engineering
+- Governace Risk and Complaince
 
-Here are some ideas to get you started:
+## Projects
+| Project | Discription | Repository |
+|---------|-------------|------------|
+| OSINT Investigation | Conducted an OSINT Investigation on a target organization | Coming soon |
+| Log Analysis | Analyzed IIS and Windows Event Logs to identify attacks | Coming soon |
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Skills
+### Operating Systems
+- Windows
+- Linux
+
+### Networking
+- TCP/IP
+- DNS
+- HTTP
+- FTP
+- SSH
+- TELNET
+
+### Cybersecurity Tools
+- Nmap
+- WireShark
+- BurpSuite
+- Splunk
+- Snort
+- Suricata
+- ELK
+- Git
+- GitHub
+
+## Certifications
+- ISC2 CC (In Progress)
+- CompTIA Security+ (In Progress)
+
+## Education
+- NIIT Port Harcourt: Cybersecurity Program
+
+## Contact
+- Email: morgantariladei@email.com
+- LinkedIn: 
